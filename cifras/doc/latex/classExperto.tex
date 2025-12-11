@@ -1,0 +1,110 @@
+\doxysection{Experto Class Reference}
+\hypertarget{classExperto}{}\label{classExperto}\index{Experto@{Experto}}
+
+
+Clase que se encarga de, generar la solución para obtener el número objetivo. El nombre hace referencia al programa televisivo.  
+
+
+
+
+{\ttfamily \#include $<$experto.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classExperto_a8b7960f9d4132a4c83f538ed5078b577}{Experto}} (int \mbox{\hyperlink{main_8cpp_ad1f813cdfec2fc62deba604e8c87eb57}{SOLUCION}})
+\begin{DoxyCompactList}\small\item\em Crea un "{}experto"{} seteando la mejor distancia al mayor número entero posible, la mejor solución a vacía y el objetivo al número que queremos conseguir. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classExperto_ae64015d9dd314ecc5ed45b94ac7798be}{evaluar\+\_\+solucion}} (const \mbox{\hyperlink{structNumHist}{Num\+Hist}} \&nh)
+\begin{DoxyCompactList}\small\item\em Comprueba si ese número es mejor que el que ya hay registrado, en caso negativo no hace nada y en caso positivo cambia los valores que tiene el experto ya registrados para el la mejor solucion posible encontrada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classExperto_a5f562b039dc91f8abd4ef22c292c1d33}{resolver}} (std\+::vector$<$ \mbox{\hyperlink{structNumHist}{Num\+Hist}} $>$ vec)
+\begin{DoxyCompactList}\small\item\em Va haciendo combinaciones de números y operaciones posibles hasta que en el Vector que la almacena se encuentre una cuya distancia sea cero, o hasta que acabe (se quedaría con la más cercana) \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classExperto_a650b8fc942e836f7b6f4ab122a44d77e}{Get\+\_\+\+Mejor\+\_\+\+Distancia}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve la mejor distancia que tiene el experto registrada al número objetivo. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classExperto_a1a4857bae40a484564d5d1c29b4ccff6}{Get\+\_\+\+Mejor\+\_\+\+Solucion}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve las operaciones que se han llevado a cabo para obtener el número más cercano a la solución (o la solución) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que se encarga de, generar la solución para obtener el número objetivo. El nombre hace referencia al programa televisivo. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classExperto_a8b7960f9d4132a4c83f538ed5078b577}\label{classExperto_a8b7960f9d4132a4c83f538ed5078b577} 
+\index{Experto@{Experto}!Experto@{Experto}}
+\index{Experto@{Experto}!Experto@{Experto}}
+\doxysubsubsection{\texorpdfstring{Experto()}{Experto()}}
+{\footnotesize\ttfamily Experto\+::\+Experto (\begin{DoxyParamCaption}\item[{int}]{SOLUCION }\end{DoxyParamCaption})}
+
+
+
+Crea un "{}experto"{} seteando la mejor distancia al mayor número entero posible, la mejor solución a vacía y el objetivo al número que queremos conseguir. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em SOLUCION} & es el número que se quiere conseguir con el conjunto de números que tenemos \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classExperto_ae64015d9dd314ecc5ed45b94ac7798be}\label{classExperto_ae64015d9dd314ecc5ed45b94ac7798be} 
+\index{Experto@{Experto}!evaluar\_solucion@{evaluar\_solucion}}
+\index{evaluar\_solucion@{evaluar\_solucion}!Experto@{Experto}}
+\doxysubsubsection{\texorpdfstring{evaluar\_solucion()}{evaluar\_solucion()}}
+{\footnotesize\ttfamily void Experto\+::evaluar\+\_\+solucion (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structNumHist}{Num\+Hist}} \&}]{nh }\end{DoxyParamCaption})}
+
+
+
+Comprueba si ese número es mejor que el que ya hay registrado, en caso negativo no hace nada y en caso positivo cambia los valores que tiene el experto ya registrados para el la mejor solucion posible encontrada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nh} & Es el número que se va a comprobar si está más cerca del deseado \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classExperto_a650b8fc942e836f7b6f4ab122a44d77e}\label{classExperto_a650b8fc942e836f7b6f4ab122a44d77e} 
+\index{Experto@{Experto}!Get\_Mejor\_Distancia@{Get\_Mejor\_Distancia}}
+\index{Get\_Mejor\_Distancia@{Get\_Mejor\_Distancia}!Experto@{Experto}}
+\doxysubsubsection{\texorpdfstring{Get\_Mejor\_Distancia()}{Get\_Mejor\_Distancia()}}
+{\footnotesize\ttfamily int Experto\+::\+Get\+\_\+\+Mejor\+\_\+\+Distancia (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Devuelve la mejor distancia que tiene el experto registrada al número objetivo. 
+
+\begin{DoxyReturn}{Returns}
+Mejor distancia registrada al número objetivo 
+\end{DoxyReturn}
+\Hypertarget{classExperto_a1a4857bae40a484564d5d1c29b4ccff6}\label{classExperto_a1a4857bae40a484564d5d1c29b4ccff6} 
+\index{Experto@{Experto}!Get\_Mejor\_Solucion@{Get\_Mejor\_Solucion}}
+\index{Get\_Mejor\_Solucion@{Get\_Mejor\_Solucion}!Experto@{Experto}}
+\doxysubsubsection{\texorpdfstring{Get\_Mejor\_Solucion()}{Get\_Mejor\_Solucion()}}
+{\footnotesize\ttfamily std\+::string Experto\+::\+Get\+\_\+\+Mejor\+\_\+\+Solucion (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Devuelve las operaciones que se han llevado a cabo para obtener el número más cercano a la solución (o la solución) 
+
+\begin{DoxyReturn}{Returns}
+String que contiene las operaciones que se han llevado a cabo para obtener dicha solución 
+\end{DoxyReturn}
+\Hypertarget{classExperto_a5f562b039dc91f8abd4ef22c292c1d33}\label{classExperto_a5f562b039dc91f8abd4ef22c292c1d33} 
+\index{Experto@{Experto}!resolver@{resolver}}
+\index{resolver@{resolver}!Experto@{Experto}}
+\doxysubsubsection{\texorpdfstring{resolver()}{resolver()}}
+{\footnotesize\ttfamily void Experto\+::resolver (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{structNumHist}{Num\+Hist}} $>$}]{vec }\end{DoxyParamCaption})}
+
+
+
+Va haciendo combinaciones de números y operaciones posibles hasta que en el Vector que la almacena se encuentre una cuya distancia sea cero, o hasta que acabe (se quedaría con la más cercana) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vec} & Es el Vector que guarda el conjunto S. Se usa vector ya que es más eficiente al recorrerlo \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{experto_8h}{experto.\+h}}\item 
+src/\mbox{\hyperlink{experto_8cpp}{experto.\+cpp}}\end{DoxyCompactItemize}

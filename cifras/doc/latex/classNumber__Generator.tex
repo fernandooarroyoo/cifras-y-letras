@@ -1,0 +1,76 @@
+\doxysection{Number\+\_\+\+Generator Class Reference}
+\hypertarget{classNumber__Generator}{}\label{classNumber__Generator}\index{Number\_Generator@{Number\_Generator}}
+
+
+Clase que se encarga de generar los números aleatorios necesarios para este programa.  
+
+
+
+
+{\ttfamily \#include $<$number\+\_\+generator.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classNumber__Generator_a8d0740d930fec00efeb99aeb055c4b81}{Number\+\_\+\+Generator}} ()
+\begin{DoxyCompactList}\small\item\em Pone una semilla aleatoria al generador mt19937 (recomendado por Microsoft en su documentación) \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classNumber__Generator_aa1a8b2e9e7fc903dd570918e6ce8e4d5}{Generar\+\_\+\+Objetivo}} ()
+\begin{DoxyCompactList}\small\item\em Genera un número de tres cifras natural. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classNumber__Generator_a030a3222a35e8ebe5d136722e4ddb428}{Elegir\+\_\+\+Indice}} (int n)
+\begin{DoxyCompactList}\small\item\em Genera un número entero de 0 a n (incluido) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que se encarga de generar los números aleatorios necesarios para este programa. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classNumber__Generator_a8d0740d930fec00efeb99aeb055c4b81}\label{classNumber__Generator_a8d0740d930fec00efeb99aeb055c4b81} 
+\index{Number\_Generator@{Number\_Generator}!Number\_Generator@{Number\_Generator}}
+\index{Number\_Generator@{Number\_Generator}!Number\_Generator@{Number\_Generator}}
+\doxysubsubsection{\texorpdfstring{Number\_Generator()}{Number\_Generator()}}
+{\footnotesize\ttfamily Number\+\_\+\+Generator\+::\+Number\+\_\+\+Generator (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Pone una semilla aleatoria al generador mt19937 (recomendado por Microsoft en su documentación) 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classNumber__Generator_a030a3222a35e8ebe5d136722e4ddb428}\label{classNumber__Generator_a030a3222a35e8ebe5d136722e4ddb428} 
+\index{Number\_Generator@{Number\_Generator}!Elegir\_Indice@{Elegir\_Indice}}
+\index{Elegir\_Indice@{Elegir\_Indice}!Number\_Generator@{Number\_Generator}}
+\doxysubsubsection{\texorpdfstring{Elegir\_Indice()}{Elegir\_Indice()}}
+{\footnotesize\ttfamily int Number\+\_\+\+Generator\+::\+Elegir\+\_\+\+Indice (\begin{DoxyParamCaption}\item[{int}]{n }\end{DoxyParamCaption})}
+
+
+
+Genera un número entero de 0 a n (incluido) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Es el tope de número que se puede generar, en este caso, el tamaño del set C (los posibles números que podemos coger) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Número entero comprendido entre 0 y n incluido 
+\end{DoxyReturn}
+\Hypertarget{classNumber__Generator_aa1a8b2e9e7fc903dd570918e6ce8e4d5}\label{classNumber__Generator_aa1a8b2e9e7fc903dd570918e6ce8e4d5} 
+\index{Number\_Generator@{Number\_Generator}!Generar\_Objetivo@{Generar\_Objetivo}}
+\index{Generar\_Objetivo@{Generar\_Objetivo}!Number\_Generator@{Number\_Generator}}
+\doxysubsubsection{\texorpdfstring{Generar\_Objetivo()}{Generar\_Objetivo()}}
+{\footnotesize\ttfamily int Number\+\_\+\+Generator\+::\+Generar\+\_\+\+Objetivo (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Genera un número de tres cifras natural. 
+
+\begin{DoxyReturn}{Returns}
+Número entero entre 100 y 999 (incluidos) 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{number__generator_8h}{number\+\_\+generator.\+h}}\item 
+src/\mbox{\hyperlink{number__generator_8cpp}{number\+\_\+generator.\+cpp}}\end{DoxyCompactItemize}
