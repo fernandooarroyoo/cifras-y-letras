@@ -27,6 +27,9 @@ void Experto::resolver(std::vector<NumHist> vec){
       return; // encontramos el exacto así que podemos devolverlo ya
   }
 
+  //Iterando en la lista, si solo queda un número nos quedamos con ese (porque ya no se puede iterar más)
+  if(vec.size()<=1) return;
+
   // Caso normal -> seleccionamos dos números
   for (int i = 0; i < vec.size(); ++i)
   {
